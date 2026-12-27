@@ -1,0 +1,10 @@
+name = "ai-hub-example"
+main = "worker.mjs"
+compatibility_date = "2026-01-01"
+workers_dev = false
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-hub-example"
+database_id = "REPLACE_WITH_AUTHORIZED_D1_ID"
+[triggers]
+crons = ["*/5 * * * *"]
