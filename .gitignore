@@ -1,0 +1,17 @@
+private_data/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.db-*
+*.log
+.env
+.env.*
+!.env.example
+.dev.vars*
+.wrangler/
+wrangler.toml
+tokens.json
+*.pem
+*.key
+evidence/
